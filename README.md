@@ -1,3 +1,2 @@
 # GuiaPratica
 "Bienvenido"
-vanessa garay
